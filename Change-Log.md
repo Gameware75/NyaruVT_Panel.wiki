@@ -28,11 +28,12 @@ Dies ist die Erste Version deswegen Gibt es  keinen Change-Log
 
 - Removed the "Created by gameware75" footer from the main screen.
 
-# 1.0.1
+# 1.0.2
 ## ✨ Added
 
 - **Custom Lock Feature**:
     - Added a lock functionality to restrict access to the panel.
+- Added an icon to indicate when a product is in cooldown.
     - Displays a custom message explaining the reason for the restriction.
 
 ## 🔄 Changed
@@ -40,3 +41,6 @@ Dies ist die Erste Version deswegen Gibt es  keinen Change-Log
 - **Offline Screen Removed**:
     - The dedicated offline screen has been completely removed.
     - Users can now browse all products, view the ranking list, and access other features even when NyaruVT is offline. However, purchasing remains unavailable in offline mode.
+
+## 🐞 Fixed
+- Resolved an issue where pages with large images displayed incorrect page counts.
